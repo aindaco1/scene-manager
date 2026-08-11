@@ -1,4 +1,4 @@
-# Scene Manager (Example Plugin)
+# Scene Manager
 
 Scene Manager builds on the original Scene Outline plugin. It now:
 
@@ -15,6 +15,19 @@ One scene index built with `context.screenplay.scenes()` drives all of these fea
 - `document:read`
 - `document:write`
 - Optional: `ui:mount`
+
+## Development
+
+This repository is designed to be checked out at
+`examples/plugins/scene-outline` inside the
+[Grainery repository](https://github.com/jayrenteria/grainery). That keeps the
+plugin SDK and packaging tools shared with the host rather than duplicated.
+
+From the Grainery repository root:
+
+```bash
+npm --prefix examples/plugins/scene-outline test
+```
 
 ## Packaging
 

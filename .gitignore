@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.grainery-plugin.zip
+.DS_Store
